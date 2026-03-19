@@ -1,0 +1,5 @@
+org\itson\dogosobregon\dominio\HotDog.class
+org\itson\dogosobregon\dominio\MetodoPago.class
+org\itson\dogosobregon\dominio\PedidoDetalle.class
+org\itson\dogosobregon\dominio\Cliente.class
+org\itson\dogosobregon\dominio\Pedido.class

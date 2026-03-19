@@ -1,0 +1,9 @@
+org\itson\dogosobregon\persistencias\IGenericoDAO.class
+org\itson\dogosobregon\persistencias\HotDogDAO.class
+org\itson\dogosobregon\persistencias\IPedidoDetalleDAO.class
+org\itson\dogosobregon\persistencias\IPedidoDAO.class
+org\itson\dogosobregon\persistencias\IHotDogDAO.class
+org\itson\dogosobregon\persistencias\PedidoDAO.class
+org\itson\dogosobregon\persistencias\PedidoDetalleDAO.class
+org\itson\dogosobregon\persistencias\IClienteDAO.class
+org\itson\dogosobregon\persistencias\ClienteDAO.class

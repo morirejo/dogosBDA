@@ -1,0 +1,9 @@
+org\itson\dogosobregon\servicios\HotDogService.class
+org\itson\dogosobregon\servicios\PedidoService.class
+org\itson\dogosobregon\servicios\ClienteService.class
+org\itson\dogosobregon\servicios\IClienteService.class
+org\itson\dogosobregon\servicios\IPedidoDetalleService.class
+org\itson\dogosobregon\servicios\PedidoDetalleService.class
+org\itson\dogosobregon\servicios\IGenericoService.class
+org\itson\dogosobregon\servicios\IPedidoService.class
+org\itson\dogosobregon\servicios\IHotDogService.class
